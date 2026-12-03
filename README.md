@@ -1,4 +1,4 @@
-# RAD-SHIELD — Operatör Konsolu (stant demosu)
+# ORCA-AI— Operatör Konsolu (stant demosu)
 
 Dört katmanlı pipeline'ın ne yaptığını, hangi sırayla yaptığını ve operatöre ne
 teslim ettiğini açıklama gerektirmeden gösteren, **kayıttan oynatmalı** konsol.
